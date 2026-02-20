@@ -1,0 +1,54 @@
+body{
+    width:100%;
+    min-height:100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    overflow:hidden;
+    padding:20px;
+}
+
+.container{
+    text-align:center;
+    width:100%;
+    max-width:500px;
+}
+
+h1{
+    font-size:clamp(1.8rem, 5vw, 2.5rem);
+    color:white;
+    margin-bottom:20px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    font-size:1rem;
+    border:none;
+    border-radius:20px;
+    background:white;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#mensagemFinal{
+    margin-top:20px;
+    font-size:1.5rem;
+    color:white;
+}
+
+.heart{
+    position:absolute;
+    bottom:-20px;
+    animation:subir 4s linear infinite;
+}
+
+@keyframes subir{
+    0%{ transform:translateY(0); opacity:1;}
+    100%{ transform:translateY(-100vh); opacity:0;}
+}

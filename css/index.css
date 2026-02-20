@@ -1,0 +1,40 @@
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:#111;
+  font-family:Arial;
+  color:white;
+  padding:20px;
+}
+
+.base{
+  text-align:center;
+  width:100%;
+  max-width:400px;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:none;
+  margin-top:10px;
+  font-size:16px;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.respost{
+  margin-top:15px;
+  color:#ff4d4d;
+}
